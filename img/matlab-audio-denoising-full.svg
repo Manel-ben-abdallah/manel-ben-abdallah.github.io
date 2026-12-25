@@ -1,61 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 594" font-family="Segoe UI, Arial, sans-serif">
-<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b5bdb"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker></defs>
-<rect width="1010" height="594" fill="#ffffff"/>
-<text x="20" y="30" font-size="17" font-weight="600" fill="#1b1f24">Audio signal denoising (MATLAB)</text>
-<text x="20" y="84.0" font-size="13" font-weight="600" fill="#5f6b7a">Input</text>
-<rect x="170" y="50" width="401" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="370" y="84" font-size="12.5" text-anchor="middle" fill="#1b1f24">Audio file (audioread)</text>
-<rect x="589" y="50" width="401" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="790" y="84" font-size="12.5" text-anchor="middle" fill="#1b1f24">White-noise injection for testing</text>
-<text x="20" y="188.0" font-size="13" font-weight="600" fill="#5f6b7a">Analysis</text>
-<rect x="170" y="154" width="820" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="580" y="188" font-size="12.5" text-anchor="middle" fill="#1b1f24">FFT spectrum — original vs noisy</text>
-<text x="20" y="292.0" font-size="13" font-weight="600" fill="#5f6b7a">Processing</text>
-<rect x="170" y="258" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="301" y="284" font-size="12.5" text-anchor="middle" fill="#1b1f24">Butterworth &amp; FIR filters (butter,</text>
-<text x="301" y="299" font-size="12.5" text-anchor="middle" fill="#1b1f24">fir1)</text>
-<rect x="449" y="258" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="580" y="284" font-size="12.5" text-anchor="middle" fill="#1b1f24">Spectral mask — keep bins above 10 %</text>
-<text x="580" y="299" font-size="12.5" text-anchor="middle" fill="#1b1f24">of the peak, then IFFT</text>
-<rect x="729" y="258" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="859" y="292" font-size="12.5" text-anchor="middle" fill="#1b1f24">Equalisation</text>
-<text x="20" y="396.0" font-size="13" font-weight="600" fill="#5f6b7a">Effects</text>
-<rect x="170" y="362" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="301" y="396" font-size="12.5" text-anchor="middle" fill="#1b1f24">Truncation</text>
-<rect x="449" y="362" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="580" y="396" font-size="12.5" text-anchor="middle" fill="#1b1f24">Compression (incl. by segments)</text>
-<rect x="729" y="362" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="859" y="396" font-size="12.5" text-anchor="middle" fill="#1b1f24">Chorus</text>
-<text x="20" y="500.0" font-size="13" font-weight="600" fill="#5f6b7a">GUI · uicontrol</text>
-<rect x="170" y="466" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="301" y="500" font-size="12.5" text-anchor="middle" fill="#1b1f24">Load, play, stop, volume</text>
-<rect x="449" y="466" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="580" y="500" font-size="12.5" text-anchor="middle" fill="#1b1f24">Time &amp; spectrum plots</text>
-<rect x="729" y="466" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="859" y="500" font-size="12.5" text-anchor="middle" fill="#1b1f24">WAV export (audiowrite)</text>
-<line x1="370" y1="108" x2="370" y2="131.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="790" y1="108" x2="790" y2="131.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="370" y1="131.0" x2="790" y2="131.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="580" y1="131.0" x2="580" y2="152" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<line x1="580" y1="212" x2="580" y2="235.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="301" y1="235.0" x2="859" y2="235.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="301" y1="235.0" x2="301" y2="256" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<line x1="580" y1="235.0" x2="580" y2="256" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<line x1="859" y1="235.0" x2="859" y2="256" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<line x1="301" y1="316" x2="301" y2="339.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="580" y1="316" x2="580" y2="339.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="859" y1="316" x2="859" y2="339.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="301" y1="339.0" x2="859" y2="339.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="301" y1="339.0" x2="301" y2="360" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<line x1="580" y1="339.0" x2="580" y2="360" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<line x1="859" y1="339.0" x2="859" y2="360" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<line x1="301" y1="420" x2="301" y2="443.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="580" y1="420" x2="580" y2="443.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="859" y1="420" x2="859" y2="443.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="301" y1="443.0" x2="859" y2="443.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="301" y1="443.0" x2="301" y2="464" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<line x1="580" y1="443.0" x2="580" y2="464" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<line x1="859" y1="443.0" x2="859" y2="464" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<rect x="170" y="548" width="820" height="32" rx="8" fill="#e6fcf5" stroke="#0ca678"/>
-<text x="580.0" y="569" font-size="13" font-weight="600" text-anchor="middle" fill="#087f5b">MATLAB graphical interfaces to process, listen to and compare signals</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 594" font-family="Manrope, Segoe UI, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#754b58"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c18b91"/></marker></defs>
+<rect width="1010" height="594" fill="#fdfbfa"/>
+<text x="20" y="30" font-size="17" font-weight="600" fill="#29252a">Audio signal denoising (MATLAB)</text>
+<text x="20" y="84.0" font-size="13" font-weight="600" fill="#6b5e66">Input</text>
+<rect x="170" y="50" width="401" height="58" rx="10" fill="#f6edef" stroke="#754b58" stroke-width="1.5"/>
+<text x="370" y="84" font-size="12.5" text-anchor="middle" fill="#29252a">Audio file (audioread)</text>
+<rect x="589" y="50" width="401" height="58" rx="10" fill="#f6edef" stroke="#754b58" stroke-width="1.5"/>
+<text x="790" y="84" font-size="12.5" text-anchor="middle" fill="#29252a">White-noise injection for testing</text>
+<text x="20" y="188.0" font-size="13" font-weight="600" fill="#6b5e66">Analysis</text>
+<rect x="170" y="154" width="820" height="58" rx="10" fill="#f6edef" stroke="#754b58" stroke-width="1.5"/>
+<text x="580" y="188" font-size="12.5" text-anchor="middle" fill="#29252a">FFT spectrum — original vs noisy</text>
+<text x="20" y="292.0" font-size="13" font-weight="600" fill="#6b5e66">Processing</text>
+<rect x="170" y="258" width="261" height="58" rx="10" fill="#f6edef" stroke="#754b58" stroke-width="1.5"/>
+<text x="301" y="284" font-size="12.5" text-anchor="middle" fill="#29252a">Butterworth &amp; FIR filters (butter,</text>
+<text x="301" y="299" font-size="12.5" text-anchor="middle" fill="#29252a">fir1)</text>
+<rect x="449" y="258" width="261" height="58" rx="10" fill="#f6edef" stroke="#754b58" stroke-width="1.5"/>
+<text x="580" y="284" font-size="12.5" text-anchor="middle" fill="#29252a">Spectral mask — keep bins above 10 %</text>
+<text x="580" y="299" font-size="12.5" text-anchor="middle" fill="#29252a">of the peak, then IFFT</text>
+<rect x="729" y="258" width="261" height="58" rx="10" fill="#f6edef" stroke="#754b58" stroke-width="1.5"/>
+<text x="859" y="292" font-size="12.5" text-anchor="middle" fill="#29252a">Equalisation</text>
+<text x="20" y="396.0" font-size="13" font-weight="600" fill="#6b5e66">Effects</text>
+<rect x="170" y="362" width="261" height="58" rx="10" fill="#f6edef" stroke="#754b58" stroke-width="1.5"/>
+<text x="301" y="396" font-size="12.5" text-anchor="middle" fill="#29252a">Truncation</text>
+<rect x="449" y="362" width="261" height="58" rx="10" fill="#f6edef" stroke="#754b58" stroke-width="1.5"/>
+<text x="580" y="396" font-size="12.5" text-anchor="middle" fill="#29252a">Compression (incl. by segments)</text>
+<rect x="729" y="362" width="261" height="58" rx="10" fill="#f6edef" stroke="#754b58" stroke-width="1.5"/>
+<text x="859" y="396" font-size="12.5" text-anchor="middle" fill="#29252a">Chorus</text>
+<text x="20" y="500.0" font-size="13" font-weight="600" fill="#6b5e66">GUI · uicontrol</text>
+<rect x="170" y="466" width="261" height="58" rx="10" fill="#f6edef" stroke="#754b58" stroke-width="1.5"/>
+<text x="301" y="500" font-size="12.5" text-anchor="middle" fill="#29252a">Load, play, stop, volume</text>
+<rect x="449" y="466" width="261" height="58" rx="10" fill="#f6edef" stroke="#754b58" stroke-width="1.5"/>
+<text x="580" y="500" font-size="12.5" text-anchor="middle" fill="#29252a">Time &amp; spectrum plots</text>
+<rect x="729" y="466" width="261" height="58" rx="10" fill="#f6edef" stroke="#754b58" stroke-width="1.5"/>
+<text x="859" y="500" font-size="12.5" text-anchor="middle" fill="#29252a">WAV export (audiowrite)</text>
+<line x1="370" y1="108" x2="370" y2="131.0" stroke="#754b58" stroke-width="2" fill="none"/>
+<line x1="790" y1="108" x2="790" y2="131.0" stroke="#754b58" stroke-width="2" fill="none"/>
+<line x1="370" y1="131.0" x2="790" y2="131.0" stroke="#754b58" stroke-width="2" fill="none"/>
+<line x1="580" y1="131.0" x2="580" y2="152" stroke="#754b58" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="580" y1="212" x2="580" y2="235.0" stroke="#754b58" stroke-width="2" fill="none"/>
+<line x1="301" y1="235.0" x2="859" y2="235.0" stroke="#754b58" stroke-width="2" fill="none"/>
+<line x1="301" y1="235.0" x2="301" y2="256" stroke="#754b58" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="580" y1="235.0" x2="580" y2="256" stroke="#754b58" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="859" y1="235.0" x2="859" y2="256" stroke="#754b58" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="301" y1="316" x2="301" y2="339.0" stroke="#754b58" stroke-width="2" fill="none"/>
+<line x1="580" y1="316" x2="580" y2="339.0" stroke="#754b58" stroke-width="2" fill="none"/>
+<line x1="859" y1="316" x2="859" y2="339.0" stroke="#754b58" stroke-width="2" fill="none"/>
+<line x1="301" y1="339.0" x2="859" y2="339.0" stroke="#754b58" stroke-width="2" fill="none"/>
+<line x1="301" y1="339.0" x2="301" y2="360" stroke="#754b58" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="580" y1="339.0" x2="580" y2="360" stroke="#754b58" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="859" y1="339.0" x2="859" y2="360" stroke="#754b58" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="301" y1="420" x2="301" y2="443.0" stroke="#754b58" stroke-width="2" fill="none"/>
+<line x1="580" y1="420" x2="580" y2="443.0" stroke="#754b58" stroke-width="2" fill="none"/>
+<line x1="859" y1="420" x2="859" y2="443.0" stroke="#754b58" stroke-width="2" fill="none"/>
+<line x1="301" y1="443.0" x2="859" y2="443.0" stroke="#754b58" stroke-width="2" fill="none"/>
+<line x1="301" y1="443.0" x2="301" y2="464" stroke="#754b58" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="580" y1="443.0" x2="580" y2="464" stroke="#754b58" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="859" y1="443.0" x2="859" y2="464" stroke="#754b58" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="170" y="548" width="820" height="32" rx="8" fill="#f0eaf4" stroke="#8e739e"/>
+<text x="580.0" y="569" font-size="13" font-weight="600" text-anchor="middle" fill="#644b73">MATLAB graphical interfaces to process, listen to and compare signals</text>
 </svg>
