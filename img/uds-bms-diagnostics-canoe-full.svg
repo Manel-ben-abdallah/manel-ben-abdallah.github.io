@@ -1,19 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 902 278" font-family="Segoe UI, Arial, sans-serif">
-<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b5bdb"/></marker></defs>
-<rect width="902" height="278" fill="#ffffff"/>
-<text x="20" y="28" font-size="16" font-weight="600" fill="#1b1f24">UDS diagnostics for an EV battery management system</text>
-<rect x="20" y="50" width="190" height="64" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="115.0" y="87.0" font-size="13" text-anchor="middle" fill="#1b1f24">Tester ECU (client)</text>
-<rect x="244" y="50" width="190" height="64" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="339.0" y="87.0" font-size="13" text-anchor="middle" fill="#1b1f24">CAN bus (PowerTrain.dbc)</text>
-<rect x="468" y="50" width="190" height="64" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="563.0" y="87.0" font-size="13" text-anchor="middle" fill="#1b1f24">BMS ECU (server)</text>
-<rect x="692" y="50" width="190" height="64" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="787.0" y="87.0" font-size="13" text-anchor="middle" fill="#1b1f24">DIDs &amp; DTCs (CDD)</text>
-<rect x="692" y="164" width="190" height="64" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="787.0" y="201.0" font-size="13" text-anchor="middle" fill="#1b1f24">Panel dashboard + alerts</text>
-<line x1="210" y1="82.0" x2="244" y2="82.0" stroke="#3b5bdb" stroke-width="2" marker-end="url(#a)"/>
-<line x1="434" y1="82.0" x2="468" y2="82.0" stroke="#3b5bdb" stroke-width="2" marker-end="url(#a)"/>
-<line x1="658" y1="82.0" x2="692" y2="82.0" stroke="#3b5bdb" stroke-width="2" marker-end="url(#a)"/>
-<line x1="787.0" y1="114" x2="787.0" y2="164" stroke="#3b5bdb" stroke-width="2" marker-end="url(#a)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 594" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b5bdb"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker></defs>
+<rect width="1010" height="594" fill="#ffffff"/>
+<text x="20" y="30" font-size="17" font-weight="600" fill="#1b1f24">UDS diagnostics for an EV battery management system</text>
+<text x="20" y="84.0" font-size="13" font-weight="600" fill="#5f6b7a">Tester ECU</text>
+<rect x="170" y="50" width="401" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="370" y="84" font-size="12.5" text-anchor="middle" fill="#1b1f24">CAPL client node — sends UDS requests</text>
+<rect x="589" y="50" width="401" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="790" y="84" font-size="12.5" text-anchor="middle" fill="#1b1f24">Test scenarios</text>
+<text x="20" y="188.0" font-size="13" font-weight="600" fill="#5f6b7a">Diagnostics</text>
+<rect x="170" y="154" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="301" y="188" font-size="12.5" text-anchor="middle" fill="#1b1f24">0x22 ReadDataByIdentifier</text>
+<rect x="449" y="154" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="580" y="188" font-size="12.5" text-anchor="middle" fill="#1b1f24">0x2E WriteDataByIdentifier</text>
+<rect x="729" y="154" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="859" y="188" font-size="12.5" text-anchor="middle" fill="#1b1f24">CDD (CANdelaStudio) — 7 DIDs, 7 DTCs</text>
+<text x="20" y="292.0" font-size="13" font-weight="600" fill="#5f6b7a">Network</text>
+<rect x="170" y="258" width="820" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="580" y="292" font-size="12.5" text-anchor="middle" fill="#1b1f24">CAN bus — PowerTrain.dbc (CANdb++)</text>
+<text x="20" y="396.0" font-size="13" font-weight="600" fill="#5f6b7a">BMS ECU</text>
+<rect x="170" y="362" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="301" y="396" font-size="12.5" text-anchor="middle" fill="#1b1f24">CAPL server node — UDS responses</text>
+<rect x="449" y="362" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="580" y="396" font-size="12.5" text-anchor="middle" fill="#1b1f24">Battery data (DIDs)</text>
+<rect x="729" y="362" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="859" y="388" font-size="12.5" text-anchor="middle" fill="#1b1f24">Threshold faults → DTCs (e.g. &gt; 45</text>
+<text x="859" y="403" font-size="12.5" text-anchor="middle" fill="#1b1f24">°C, &gt; 300 A)</text>
+<text x="20" y="500.0" font-size="13" font-weight="600" fill="#5f6b7a">Supervision</text>
+<rect x="170" y="466" width="401" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="370" y="500" font-size="12.5" text-anchor="middle" fill="#1b1f24">CANoe Panel Designer dashboard</text>
+<rect x="589" y="466" width="401" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="790" y="500" font-size="12.5" text-anchor="middle" fill="#1b1f24">Alerts on DTCs</text>
+<line x1="370" y1="108" x2="370" y2="131.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="790" y1="108" x2="790" y2="131.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="301" y1="131.0" x2="859" y2="131.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="301" y1="131.0" x2="301" y2="152" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="580" y1="131.0" x2="580" y2="152" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="859" y1="131.0" x2="859" y2="152" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="301" y1="212" x2="301" y2="235.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="580" y1="212" x2="580" y2="235.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="859" y1="212" x2="859" y2="235.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="301" y1="235.0" x2="859" y2="235.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="580" y1="235.0" x2="580" y2="256" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="580" y1="316" x2="580" y2="339.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="301" y1="339.0" x2="859" y2="339.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="301" y1="339.0" x2="301" y2="360" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="580" y1="339.0" x2="580" y2="360" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="859" y1="339.0" x2="859" y2="360" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="301" y1="420" x2="301" y2="443.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="580" y1="420" x2="580" y2="443.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="859" y1="420" x2="859" y2="443.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="301" y1="443.0" x2="859" y2="443.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="370" y1="443.0" x2="370" y2="464" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="790" y1="443.0" x2="790" y2="464" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="170" y="548" width="820" height="32" rx="8" fill="#e6fcf5" stroke="#0ca678"/>
+<text x="580.0" y="569" font-size="13" font-weight="600" text-anchor="middle" fill="#087f5b">Simulated in Vector CANoe — UDS (ISO 14229) over CAN</text>
 </svg>
