@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 902 278" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b5bdb"/></marker></defs>
+<rect width="902" height="278" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" font-weight="600" fill="#1b1f24">AI Translation — real-time conference translation</text>
+<rect x="20" y="50" width="190" height="64" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="115.0" y="87.0" font-size="13" text-anchor="middle" fill="#1b1f24">Microphone</text>
+<rect x="244" y="50" width="190" height="64" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="339.0" y="71.0" font-size="13" text-anchor="middle" fill="#1b1f24">Denoising (spectral</text>
+<text x="339.0" y="87.0" font-size="13" text-anchor="middle" fill="#1b1f24">gating / Demucs /</text>
+<text x="339.0" y="103.0" font-size="13" text-anchor="middle" fill="#1b1f24">DeepFilterNet, RMS, VAD)</text>
+<rect x="468" y="50" width="190" height="64" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="563.0" y="87.0" font-size="13" text-anchor="middle" fill="#1b1f24">ASR: fine-tuned Whisper</text>
+<rect x="692" y="50" width="190" height="64" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="787.0" y="79.0" font-size="13" text-anchor="middle" fill="#1b1f24">SaT streaming</text>
+<text x="787.0" y="95.0" font-size="13" text-anchor="middle" fill="#1b1f24">segmentation</text>
+<rect x="692" y="164" width="190" height="64" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="787.0" y="201.0" font-size="13" text-anchor="middle" fill="#1b1f24">Machine translation</text>
+<rect x="468" y="164" width="190" height="64" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="563.0" y="201.0" font-size="13" text-anchor="middle" fill="#1b1f24">Live captions</text>
+<line x1="210" y1="82.0" x2="244" y2="82.0" stroke="#3b5bdb" stroke-width="2" marker-end="url(#a)"/>
+<line x1="434" y1="82.0" x2="468" y2="82.0" stroke="#3b5bdb" stroke-width="2" marker-end="url(#a)"/>
+<line x1="658" y1="82.0" x2="692" y2="82.0" stroke="#3b5bdb" stroke-width="2" marker-end="url(#a)"/>
+<line x1="787.0" y1="114" x2="787.0" y2="164" stroke="#3b5bdb" stroke-width="2" marker-end="url(#a)"/>
+<line x1="692" y1="196.0" x2="658" y2="196.0" stroke="#3b5bdb" stroke-width="2" marker-end="url(#a)"/>
+</svg>
