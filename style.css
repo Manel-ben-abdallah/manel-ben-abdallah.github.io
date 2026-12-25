@@ -3802,3 +3802,14 @@ dialog.lightbox-dialog[open] {
   }
 }
 
+
+/* Logo in the header */
+.brand { display: inline-flex; align-items: center; gap: .6rem; }
+.brand-logo { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 1px rgba(117,75,88,.18); }
+@media (max-width: 480px) {
+  .brand { gap: .4rem; }
+  .brand-logo { width: 26px; height: 26px; }
+}
+@media (max-width: 380px) {
+  .brand-logo { display: none; }
+}
