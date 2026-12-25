@@ -3,24 +3,15 @@
 <rect width="1010" height="698" fill="#ffffff"/>
 <text x="20" y="30" font-size="17" font-weight="600" fill="#1b1f24">Industrial monitoring system on two STM32</text>
 <text x="20" y="84.0" font-size="13" font-weight="600" fill="#5f6b7a">Sensors</text>
-<rect x="170" y="50" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="301" y="76" font-size="12.5" text-anchor="middle" fill="#1b1f24">DHT22 — humidity, temperature</text>
-<text x="301" y="91" font-size="12.5" text-anchor="middle" fill="#1b1f24">(single-wire, PB14)</text>
-<rect x="449" y="50" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="580" y="76" font-size="12.5" text-anchor="middle" fill="#1b1f24">BMP180 — pressure, temperature</text>
-<text x="580" y="91" font-size="12.5" text-anchor="middle" fill="#1b1f24">(I2C1)</text>
-<rect x="729" y="50" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="859" y="76" font-size="12.5" text-anchor="middle" fill="#1b1f24">BME680 — temperature, pressure,</text>
-<text x="859" y="91" font-size="12.5" text-anchor="middle" fill="#1b1f24">humidity, gas (I2C1)</text>
+<rect x="170" y="50" width="401" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="370" y="84" font-size="12.5" text-anchor="middle" fill="#1b1f24">DHT22 — humidity, temperature (single-wire, PB14)</text>
+<rect x="589" y="50" width="401" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="790" y="84" font-size="12.5" text-anchor="middle" fill="#1b1f24">BMP180 — pressure, temperature (I2C1)</text>
 <text x="20" y="188.0" font-size="13" font-weight="600" fill="#5f6b7a">Drivers</text>
-<rect x="170" y="154" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="301" y="180" font-size="12.5" text-anchor="middle" fill="#1b1f24">Microsecond timing on TIM1 +</text>
-<text x="301" y="195" font-size="12.5" text-anchor="middle" fill="#1b1f24">timeouts</text>
-<rect x="449" y="154" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="580" y="188" font-size="12.5" text-anchor="middle" fill="#1b1f24">DHT22 checksum check</text>
-<rect x="729" y="154" width="261" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
-<text x="859" y="180" font-size="12.5" text-anchor="middle" fill="#1b1f24">BME680 forced mode, oversampling,</text>
-<text x="859" y="195" font-size="12.5" text-anchor="middle" fill="#1b1f24">IIR filter</text>
+<rect x="170" y="154" width="401" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="370" y="188" font-size="12.5" text-anchor="middle" fill="#1b1f24">Microsecond timing on TIM1 + timeouts</text>
+<rect x="589" y="154" width="401" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
+<text x="790" y="188" font-size="12.5" text-anchor="middle" fill="#1b1f24">DHT22 checksum check</text>
 <text x="20" y="292.0" font-size="13" font-weight="600" fill="#5f6b7a">Sensor node</text>
 <rect x="170" y="258" width="401" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
 <text x="370" y="292" font-size="12.5" text-anchor="middle" fill="#1b1f24">STM32F407 — acquisition every 2 s</text>
@@ -37,17 +28,14 @@
 <text x="20" y="604.0" font-size="13" font-weight="600" fill="#5f6b7a">HMI</text>
 <rect x="170" y="570" width="820" height="58" rx="10" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>
 <text x="580" y="604" font-size="12.5" text-anchor="middle" fill="#1b1f24">2-line LCD via I2C backpack (0x27), 4-bit mode</text>
-<line x1="301" y1="108" x2="301" y2="131.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="580" y1="108" x2="580" y2="131.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="859" y1="108" x2="859" y2="131.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="301" y1="131.0" x2="859" y2="131.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="301" y1="131.0" x2="301" y2="152" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<line x1="580" y1="131.0" x2="580" y2="152" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<line x1="859" y1="131.0" x2="859" y2="152" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<line x1="301" y1="212" x2="301" y2="235.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="580" y1="212" x2="580" y2="235.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="859" y1="212" x2="859" y2="235.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
-<line x1="301" y1="235.0" x2="859" y2="235.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="370" y1="108" x2="370" y2="131.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="790" y1="108" x2="790" y2="131.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="370" y1="131.0" x2="790" y2="131.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="370" y1="131.0" x2="370" y2="152" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="790" y1="131.0" x2="790" y2="152" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<line x1="370" y1="212" x2="370" y2="235.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="790" y1="212" x2="790" y2="235.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
+<line x1="370" y1="235.0" x2="790" y2="235.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
 <line x1="370" y1="235.0" x2="370" y2="256" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
 <line x1="790" y1="235.0" x2="790" y2="256" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
 <line x1="370" y1="316" x2="370" y2="339.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
@@ -63,5 +51,5 @@
 <line x1="370" y1="547.0" x2="790" y2="547.0" stroke="#3b5bdb" stroke-width="2" fill="none"/>
 <line x1="580" y1="547.0" x2="580" y2="568" stroke="#3b5bdb" stroke-width="2" fill="none" marker-end="url(#a)"/>
 <rect x="170" y="652" width="820" height="32" rx="8" fill="#e6fcf5" stroke="#0ca678"/>
-<text x="580.0" y="673" font-size="13" font-weight="600" text-anchor="middle" fill="#087f5b">Two STM32F407 boards in C (HAL) — the BME680 adds air quality (gas resistance)</text>
+<text x="580.0" y="673" font-size="13" font-weight="600" text-anchor="middle" fill="#087f5b">Two STM32F407 boards in C (HAL)</text>
 </svg>
