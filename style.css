@@ -3813,3 +3813,35 @@ dialog.lightbox-dialog[open] {
 @media (max-width: 380px) {
   .brand-logo { display: none; }
 }
+
+/* Mobile: small photo aligned with the name */
+@media (max-width: 640px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "kicker kicker"
+      "title photo"
+      "role photo"
+      "bio bio"
+      "actions actions"
+      "links links";
+    column-gap: 14px;
+    row-gap: 0;
+    align-items: center;
+  }
+  .hero-copy { display: contents; }
+  .hero-kicker { grid-area: kicker; }
+  .hero-title { grid-area: title; align-self: end; margin-bottom: 6px; }
+  .hero-role { grid-area: role; align-self: start; }
+  .hero-bio { grid-area: bio; }
+  .hero-actions { grid-area: actions; }
+  .hero-links { grid-area: links; }
+  .hero-visual { grid-area: photo; justify-content: flex-end; }
+  .hero-visual-stack, .portrait-fusion { width: 112px; }
+  .fusion-orbit { display: none; }
+}
+
+/* Small phones: keep header buttons on screen */
+@media (max-width: 420px) {
+  .cmd-trigger { display: none; }
+}
