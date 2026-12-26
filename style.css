@@ -3814,8 +3814,8 @@ dialog.lightbox-dialog[open] {
   .brand-logo { display: none; }
 }
 
-/* Mobile: small photo aligned with the name */
-@media (max-width: 640px) {
+/* Mobile & small windows: small photo aligned with the name */
+@media (max-width: 860px) {
   .hero-grid {
     grid-template-columns: minmax(0, 1fr) auto;
     grid-template-areas:
@@ -3844,4 +3844,8 @@ dialog.lightbox-dialog[open] {
 /* Small phones: keep header buttons on screen */
 @media (max-width: 420px) {
   .cmd-trigger { display: none; }
+}
+
+@media (min-width: 641px) and (max-width: 860px) {
+  .hero-visual-stack, .portrait-fusion { width: 160px; }
 }
